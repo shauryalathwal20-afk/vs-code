@@ -1,0 +1,11 @@
+A = str(input("Enter your name :"))
+B = int(input("Enter your age :"))               
+E = input("Enter your class :")
+C = input("Enter your favourite Hobby :")
+D = input("ENter your favourite color :")
+print("Thanks for your input")
+print()
+print("Here is a paragraph about you =>")
+print('My name is',A,".") 
+print('''I am ''', B, ''' years old and I study in ''', E, '''th standard.
+My favourite color is ''', D, ''' and my favourite hobby is ''', C)
